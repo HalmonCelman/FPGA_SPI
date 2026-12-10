@@ -89,7 +89,6 @@ module spi_master_fsm #(
                     sclk_active <= 1'b0;
                     valid_out <= 1'b1;
                     state <= IDLE;
-                    spi.ss <= 1'b1; // end of frame
 
                     // RX
                     if (LSB_FIRST) begin

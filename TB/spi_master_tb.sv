@@ -25,7 +25,7 @@ spi_master_fsm #(
     .data_out,
     .valid_out,
     .ready,
-    .spi
+    .spi(spi.master)
 );
 
 assign spi.miso = 1'b0; // disable slave for now
