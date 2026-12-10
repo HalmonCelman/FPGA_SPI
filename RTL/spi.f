@@ -1,0 +1,2 @@
+-v spi_if.sv
+-v spi_master_fsm.sv

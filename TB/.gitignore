@@ -1,0 +1,6 @@
+modelsim.ini
+transcript
+work/
+vsim.wlf
+
+*.ver
